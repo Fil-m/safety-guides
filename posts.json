@@ -3,900 +3,1440 @@
   "slug": "d01-morning",
   "day": 1,
   "slot": "MORNING",
-  "title": "Severe bleeding: why a tourniquet used wrong costs the limb",
-  "do": "Press hard on the wound with both hands, add layers on top.",
-  "dont": "Don't lift the dressing to check — you restart the bleeding.",
+  "cat": "bleeding",
+  "title": "Severe bleeding: pressure first, tourniquet last",
+  "steps": [
+   "Press hard on the wound with both palms — through the clothing if needed.",
+   "Add layers on top and keep pressing 10 minutes without looking.",
+   "Bleeding from an arm or leg won't stop? Tourniquet 5–7 cm above, note the time.",
+   "Raise the limb, keep the person warm, call emergency services."
+  ],
+  "never": "Don't loosen the bandage to check, and never put a tourniquet on a neck or joint.",
   "img": "img/d01-morning.jpg",
-  "caption": "Severe bleeding: why a tourniquet used wrong costs the limb\nPress hard on the wound with both hands, add layers on top.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Severe bleeding: pressure first, tourniquet last\n\n1. Press hard on the wound with both palms — through the clothing if needed.\n2. Add layers on top and keep pressing 10 minutes without looking.\n3. Bleeding from an arm or leg won't stop? Tourniquet 5–7 cm above, note the time.\n4. Raise the limb, keep the person warm, call emergency services.\n\nNEVER: Don't loosen the bandage to check, and never put a tourniquet on a neck or joint.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d01-day",
   "day": 1,
   "slot": "DAY",
-  "title": "Toddler swallowed a button battery: you have about 2 hours",
-  "do": "Go to the ER now, keep the child upright, bring the battery pack.",
-  "dont": "Don't make them vomit or push food and water.",
+  "cat": "child",
+  "title": "Toddler swallowed a button battery: 2 hours to chemical burn",
+  "steps": [
+   "Take the child to the ER now — this is a chemical burn, not choking.",
+   "Keep them upright, no food, no drink, no vomiting.",
+   "Bring the device or the battery pack so doctors know the size.",
+   "If the child drools, refuses fluids or has chest pain — say it at triage."
+  ],
+  "never": "Don't wait for symptoms and don't try to make them vomit.",
   "img": "img/d01-day.jpg",
-  "caption": "Toddler swallowed a button battery: you have about 2 hours\nGo to the ER now, keep the child upright, bring the battery pack.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Toddler swallowed a button battery: 2 hours to chemical burn\n\n1. Take the child to the ER now — this is a chemical burn, not choking.\n2. Keep them upright, no food, no drink, no vomiting.\n3. Bring the device or the battery pack so doctors know the size.\n4. If the child drools, refuses fluids or has chest pain — say it at triage.\n\nNEVER: Don't wait for symptoms and don't try to make them vomit.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d01-evening",
   "day": 1,
   "slot": "EVENING",
-  "title": "Car in the water: the first 30 seconds decide everything",
-  "do": "Seatbelt off, open or break the side window, children out first.",
-  "dont": "Don't wait for the doors — water pressure locks them.",
+  "cat": "water",
+  "title": "Car in the water: 30 seconds to get out",
+  "steps": [
+   "Seatbelt off first — yours, then the children's.",
+   "Open or break a side window (headrest prong, glass breaker, shoe heel).",
+   "Push children out first, then follow; the car floats only 30–60 seconds.",
+   "Once out, get onto the roof and call for help."
+  ],
+  "never": "Don't wait for the doors — water pressure seals them until the cabin fills.",
   "img": "img/d01-evening.jpg",
-  "caption": "Car in the water: the first 30 seconds decide everything\nSeatbelt off, open or break the side window, children out first.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Car in the water: 30 seconds to get out\n\n1. Seatbelt off first — yours, then the children's.\n2. Open or break a side window (headrest prong, glass breaker, shoe heel).\n3. Push children out first, then follow; the car floats only 30–60 seconds.\n4. Once out, get onto the roof and call for help.\n\nNEVER: Don't wait for the doors — water pressure seals them until the cabin fills.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d02-morning",
   "day": 2,
   "slot": "MORNING",
-  "title": "Burn from boiling water: oil, ice and toothpaste make it worse",
-  "do": "Cool under running water for 20 minutes, then cover loosely.",
-  "dont": "Don't use oil, butter, ice or toothpaste.",
+  "cat": "burn",
+  "title": "Boiling water burn: cool 20 minutes, nothing else",
+  "steps": [
+   "Cool under running water 20 minutes — tap water, not ice water.",
+   "Remove rings and watches before the hand swells.",
+   "Cover loosely with cling film or a clean dry cloth.",
+   "Burns bigger than a palm, on the face, hands or joints — hospital."
+  ],
+  "never": "Don't use oil, butter, ice, toothpaste or popping blisters.",
   "img": "img/d02-morning.jpg",
-  "caption": "Burn from boiling water: oil, ice and toothpaste make it worse\nCool under running water for 20 minutes, then cover loosely.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Boiling water burn: cool 20 minutes, nothing else\n\n1. Cool under running water 20 minutes — tap water, not ice water.\n2. Remove rings and watches before the hand swells.\n3. Cover loosely with cling film or a clean dry cloth.\n4. Burns bigger than a palm, on the face, hands or joints — hospital.\n\nNEVER: Don't use oil, butter, ice, toothpaste or popping blisters.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d02-day",
   "day": 2,
   "slot": "DAY",
-  "title": "Bleach plus toilet cleaner: chlorine gas in your bathroom",
-  "do": "Leave the room, open windows, call poison control from outside.",
-  "dont": "Don't stay to finish cleaning, don't induce vomiting.",
+  "cat": "poison",
+  "title": "Bleach + toilet cleaner = chlorine gas",
+  "steps": [
+   "Get out of the bathroom and open windows on the way.",
+   "Breathe through a wet cloth, stay low if the gas is thick.",
+   "Call poison control or emergency services from fresh air.",
+   "Rest; if breathing is hard, sit upright and wait for the ambulance."
+  ],
+  "never": "Don't stay to finish cleaning and don't induce vomiting.",
   "img": "img/d02-day.jpg",
-  "caption": "Bleach plus toilet cleaner: chlorine gas in your bathroom\nLeave the room, open windows, call poison control from outside.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Bleach + toilet cleaner = chlorine gas\n\n1. Get out of the bathroom and open windows on the way.\n2. Breathe through a wet cloth, stay low if the gas is thick.\n3. Call poison control or emergency services from fresh air.\n4. Rest; if breathing is hard, sit upright and wait for the ambulance.\n\nNEVER: Don't stay to finish cleaning and don't induce vomiting.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d02-evening",
   "day": 2,
   "slot": "EVENING",
-  "title": "Gas smell in the building: one light switch can ignite it",
-  "do": "Open windows, leave, call the emergency line from outside.",
-  "dont": "Don't flip switches, use the lift or ring doorbells.",
+  "cat": "smoke",
+  "title": "Gas smell in the building: one switch can ignite it",
+  "steps": [
+   "Don't touch any switch — no lights, no doorbell, no extractor fan.",
+   "Open windows and doors quietly, then leave.",
+   "Warn neighbours by knocking, not by ringing.",
+   "Call the gas emergency line from outside, keep everyone 50 m away."
+  ],
+  "never": "Don't use the lift or light a flame to look for the leak.",
   "img": "img/d02-evening.jpg",
-  "caption": "Gas smell in the building: one light switch can ignite it\nOpen windows, leave, call the emergency line from outside.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Gas smell in the building: one switch can ignite it\n\n1. Don't touch any switch — no lights, no doorbell, no extractor fan.\n2. Open windows and doors quietly, then leave.\n3. Warn neighbours by knocking, not by ringing.\n4. Call the gas emergency line from outside, keep everyone 50 m away.\n\nNEVER: Don't use the lift or light a flame to look for the leak.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d03-morning",
   "day": 3,
   "slot": "MORNING",
-  "title": "Stroke: the FAST test and the one number that saves the brain",
-  "do": "Note the exact time symptoms started and call an ambulance.",
-  "dont": "Don't give food, water or any pills.",
+  "cat": "heart",
+  "title": "Stroke: note the time, then call",
+  "steps": [
+   "Face droops, arm drifts, speech slurs — any one is enough.",
+   "Write down the exact minute symptoms started; treatment window is 4.5 h.",
+   "Lay the person on the side if unconscious but breathing.",
+   "Call emergency services and say 'suspected stroke, onset at HH:MM'."
+  ],
+  "never": "Don't give food, water, aspirin or blood-pressure pills.",
   "img": "img/d03-morning.jpg",
-  "caption": "Stroke: the FAST test and the one number that saves the brain\nNote the exact time symptoms started and call an ambulance.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Stroke: note the time, then call\n\n1. Face droops, arm drifts, speech slurs — any one is enough.\n2. Write down the exact minute symptoms started; treatment window is 4.5 h.\n3. Lay the person on the side if unconscious but breathing.\n4. Call emergency services and say 'suspected stroke, onset at HH:MM'.\n\nNEVER: Don't give food, water, aspirin or blood-pressure pills.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d03-day",
   "day": 3,
   "slot": "DAY",
-  "title": "Choking and no cough: back blows, then thrusts",
-  "do": "5 back blows, 5 abdominal thrusts, repeat until it clears.",
-  "dont": "Don't put fingers blindly into the mouth.",
+  "cat": "airway",
+  "title": "Choking, can't cough: 5 blows, 5 thrusts",
+  "steps": [
+   "Ask 'are you choking?' — if they can't speak, act.",
+   "5 sharp back blows between the shoulder blades, leaning them forward.",
+   "5 abdominal thrusts (fist above the navel, pull inward and up).",
+   "Repeat 5+5; if they collapse, start CPR and call."
+  ],
+  "never": "Don't put fingers blindly into the mouth — you can push it deeper.",
   "img": "img/d03-day.jpg",
-  "caption": "Choking and no cough: back blows, then thrusts\n5 back blows, 5 abdominal thrusts, repeat until it clears.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Choking, can't cough: 5 blows, 5 thrusts\n\n1. Ask 'are you choking?' — if they can't speak, act.\n2. 5 sharp back blows between the shoulder blades, leaning them forward.\n3. 5 abdominal thrusts (fist above the navel, pull inward and up).\n4. Repeat 5+5; if they collapse, start CPR and call.\n\nNEVER: Don't put fingers blindly into the mouth — you can push it deeper.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d03-evening",
   "day": 3,
   "slot": "EVENING",
-  "title": "Skid on a wet road: steer where you want to go",
-  "do": "Look at your escape path and ease off the gas smoothly.",
-  "dont": "Don't slam the brakes or jerk the wheel.",
+  "cat": "road",
+  "title": "Skid on a wet road: eyes where you want to go",
+  "steps": [
+   "Ease off the gas — do not brake hard.",
+   "Look at the gap you want, not at the obstacle.",
+   "Steer smoothly in small corrections; ABS: press and hold.",
+   "Once straight, brake gently."
+  ],
+  "never": "Don't jerk the wheel or stamp on the brake mid-slide.",
   "img": "img/d03-evening.jpg",
-  "caption": "Skid on a wet road: steer where you want to go\nLook at your escape path and ease off the gas smoothly.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Skid on a wet road: eyes where you want to go\n\n1. Ease off the gas — do not brake hard.\n2. Look at the gap you want, not at the obstacle.\n3. Steer smoothly in small corrections; ABS: press and hold.\n4. Once straight, brake gently.\n\nNEVER: Don't jerk the wheel or stamp on the brake mid-slide.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d04-morning",
   "day": 4,
   "slot": "MORNING",
-  "title": "Anaphylaxis: the minutes before the airway closes",
-  "do": "Use the adrenaline pen, call EMS, lie flat with legs raised.",
-  "dont": "Don't make the person stand or walk.",
+  "cat": "heart",
+  "title": "Anaphylaxis: adrenaline first, questions later",
+  "steps": [
+   "Use the adrenaline auto-injector into the outer thigh, hold 3 s.",
+   "Call emergency services and say 'anaphylaxis'.",
+   "Lie flat, legs raised; sitting up only if breathing is easier.",
+   "Second dose after 5–15 minutes if no improvement."
+  ],
+  "never": "Don't make them stand or walk — that can cause cardiac arrest.",
   "img": "img/d04-morning.jpg",
-  "caption": "Anaphylaxis: the minutes before the airway closes\nUse the adrenaline pen, call EMS, lie flat with legs raised.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Anaphylaxis: adrenaline first, questions later\n\n1. Use the adrenaline auto-injector into the outer thigh, hold 3 s.\n2. Call emergency services and say 'anaphylaxis'.\n3. Lie flat, legs raised; sitting up only if breathing is easier.\n4. Second dose after 5–15 minutes if no improvement.\n\nNEVER: Don't make them stand or walk — that can cause cardiac arrest.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d04-day",
   "day": 4,
   "slot": "DAY",
-  "title": "Chemical in the eye: rinse 15 minutes, not 15 seconds",
-  "do": "Rinse from the nose outward for a full 15–20 minutes.",
-  "dont": "Don't rub the eye or use neutralizing drops.",
+  "cat": "poison",
+  "title": "Chemical in the eye: rinse 15 minutes",
+  "steps": [
+   "Start rinsing immediately with clean lukewarm water.",
+   "Rinse from the nose outward so the chemical doesn't reach the other eye.",
+   "Remove contact lenses if they come out easily.",
+   "Keep rinsing 15–20 minutes on the way to the ER."
+  ],
+  "never": "Don't rub, and don't try to neutralize the chemical.",
   "img": "img/d04-day.jpg",
-  "caption": "Chemical in the eye: rinse 15 minutes, not 15 seconds\nRinse from the nose outward for a full 15–20 minutes.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Chemical in the eye: rinse 15 minutes\n\n1. Start rinsing immediately with clean lukewarm water.\n2. Rinse from the nose outward so the chemical doesn't reach the other eye.\n3. Remove contact lenses if they come out easily.\n4. Keep rinsing 15–20 minutes on the way to the ER.\n\nNEVER: Don't rub, and don't try to neutralize the chemical.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d04-evening",
   "day": 4,
   "slot": "EVENING",
-  "title": "Fell through the ice: don't swim to the edge",
-  "do": "Get flat on the ice, roll away, call, throw something that floats.",
-  "dont": "Don't run to the victim — you go through too.",
+  "cat": "water",
+  "title": "Through the ice: don't swim to the edge",
+  "steps": [
+   "Keep clothes on; get horizontal and spread your arms on the ice.",
+   "Kick and roll away from the hole, never stand up.",
+   "Call for help; throw a rope, ladder or branch — don't run to them.",
+   "Get the person dry, wrapped, warm slowly."
+  ],
+  "never": "Don't run to the victim — you go through the same ice.",
   "img": "img/d04-evening.jpg",
-  "caption": "Fell through the ice: don't swim to the edge\nGet flat on the ice, roll away, call, throw something that floats.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Through the ice: don't swim to the edge\n\n1. Keep clothes on; get horizontal and spread your arms on the ice.\n2. Kick and roll away from the hole, never stand up.\n3. Call for help; throw a rope, ladder or branch — don't run to them.\n4. Get the person dry, wrapped, warm slowly.\n\nNEVER: Don't run to the victim — you go through the same ice.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d05-morning",
   "day": 5,
   "slot": "MORNING",
-  "title": "Seizure: never force anything into the mouth",
-  "do": "Protect the head, time the seizure, turn on the side afterwards.",
-  "dont": "Don't hold them down or put a spoon between the teeth.",
+  "cat": "heart",
+  "title": "Seizure: protect the head, time it",
+  "steps": [
+   "Clear hard objects away, put something soft under the head.",
+   "Time it; most stop within 2 minutes.",
+   "After it ends, turn on the side and check breathing.",
+   "Call if it lasts over 5 min, repeats, or it's a first seizure."
+  ],
+  "never": "Don't hold them down or force a spoon between the teeth.",
   "img": "img/d05-morning.jpg",
-  "caption": "Seizure: never force anything into the mouth\nProtect the head, time the seizure, turn on the side afterwards.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Seizure: protect the head, time it\n\n1. Clear hard objects away, put something soft under the head.\n2. Time it; most stop within 2 minutes.\n3. After it ends, turn on the side and check breathing.\n4. Call if it lasts over 5 min, repeats, or it's a first seizure.\n\nNEVER: Don't hold them down or force a spoon between the teeth.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d05-day",
   "day": 5,
   "slot": "DAY",
-  "title": "Child drank an unknown liquid: when vomiting kills",
-  "do": "Call poison control and keep the bottle or package.",
-  "dont": "Don't induce vomiting after acid, alkali or petrol.",
+  "cat": "poison",
+  "title": "Child drank an unknown liquid",
+  "steps": [
+   "Take the bottle away, don't rinse the mouth with force.",
+   "Call poison control; keep the container and note the amount.",
+   "If drowsy or vomiting — ER with the bottle.",
+   "Give small sips of water only if poison control says so."
+  ],
+  "never": "Don't induce vomiting after acid, alkali, petrol or foam.",
   "img": "img/d05-day.jpg",
-  "caption": "Child drank an unknown liquid: when vomiting kills\nCall poison control and keep the bottle or package.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Child drank an unknown liquid\n\n1. Take the bottle away, don't rinse the mouth with force.\n2. Call poison control; keep the container and note the amount.\n3. If drowsy or vomiting — ER with the bottle.\n4. Give small sips of water only if poison control says so.\n\nNEVER: Don't induce vomiting after acid, alkali, petrol or foam.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d05-evening",
   "day": 5,
   "slot": "EVENING",
-  "title": "Thunderstorm in an open field: crouch, don't lie down",
-  "do": "Crouch on your toes, feet together, away from trees and water.",
-  "dont": "Don't shelter under a lone tree or lie flat on the ground.",
+  "cat": "trauma",
+  "title": "Thunderstorm in the open: crouch, feet together",
+  "steps": [
+   "Leave ridges, water and single trees.",
+   "Crouch on your toes, feet together, head down, hands on knees.",
+   "Spread the group out 15 m apart.",
+   "In a car, stay inside with windows up."
+  ],
+  "never": "Don't lie flat on the ground or shelter under one tall tree.",
   "img": "img/d05-evening.jpg",
-  "caption": "Thunderstorm in an open field: crouch, don't lie down\nCrouch on your toes, feet together, away from trees and water.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Thunderstorm in the open: crouch, feet together\n\n1. Leave ridges, water and single trees.\n2. Crouch on your toes, feet together, head down, hands on knees.\n3. Spread the group out 15 m apart.\n4. In a car, stay inside with windows up.\n\nNEVER: Don't lie flat on the ground or shelter under one tall tree.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d06-morning",
   "day": 6,
   "slot": "MORNING",
-  "title": "Chest pain: what to do before the ambulance arrives",
-  "do": "Sit down, stay calm, call EMS, chew aspirin only if advised.",
-  "dont": "Don't drive yourself or take unknown pills.",
+  "cat": "heart",
+  "title": "Chest pain: sit, call, don't drive",
+  "steps": [
+   "Stop all activity and sit down, leaning slightly back.",
+   "Call emergency services; say 'chest pain, possible heart attack'.",
+   "Chew 300 mg aspirin if not allergic and not advised otherwise.",
+   "Loosen tight clothing; keep the door unlocked for the crew."
+  ],
+  "never": "Don't drive yourself and don't take random pills or 'wait it out'.",
   "img": "img/d06-morning.jpg",
-  "caption": "Chest pain: what to do before the ambulance arrives\nSit down, stay calm, call EMS, chew aspirin only if advised.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Chest pain: sit, call, don't drive\n\n1. Stop all activity and sit down, leaning slightly back.\n2. Call emergency services; say 'chest pain, possible heart attack'.\n3. Chew 300 mg aspirin if not allergic and not advised otherwise.\n4. Loosen tight clothing; keep the door unlocked for the crew.\n\nNEVER: Don't drive yourself and don't take random pills or 'wait it out'.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d06-day",
   "day": 6,
   "slot": "DAY",
-  "title": "Snake bite: no tourniquet, no suction",
-  "do": "Keep still, remove rings, immobilize the limb, get to hospital.",
-  "dont": "Don't cut, suck or apply a tight band.",
+  "cat": "animal",
+  "title": "Snake bite: still, no suction",
+  "steps": [
+   "Move away from the snake, keep the limb below heart level.",
+   "Remove rings, watches, tight clothing.",
+   "Splint the limb and keep the person still.",
+   "Hospital now — antivenom works best early."
+  ],
+  "never": "Don't cut, suck, use a tourniquet or apply ice.",
   "img": "img/d06-day.jpg",
-  "caption": "Snake bite: no tourniquet, no suction\nKeep still, remove rings, immobilize the limb, get to hospital.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Snake bite: still, no suction\n\n1. Move away from the snake, keep the limb below heart level.\n2. Remove rings, watches, tight clothing.\n3. Splint the limb and keep the person still.\n4. Hospital now — antivenom works best early.\n\nNEVER: Don't cut, suck, use a tourniquet or apply ice.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d06-evening",
   "day": 6,
   "slot": "EVENING",
-  "title": "Crowd crush: protect your chest, not your phone",
-  "do": "Arms in front of the chest, move with the flow, stay upright.",
-  "dont": "Don't bend down for dropped items.",
+  "cat": "crowd",
+  "title": "Crowd crush: protect the chest",
+  "steps": [
+   "Cross your arms in front of your chest to keep space for breathing.",
+   "Move with the flow, don't fight it.",
+   "If you fall: curl on the side, protect head and chest.",
+   "Get up only when there's clear space."
+  ],
+  "never": "Don't bend down for a phone or bag and don't push against the crowd.",
   "img": "img/d06-evening.jpg",
-  "caption": "Crowd crush: protect your chest, not your phone\nArms in front of the chest, move with the flow, stay upright.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Crowd crush: protect the chest\n\n1. Cross your arms in front of your chest to keep space for breathing.\n2. Move with the flow, don't fight it.\n3. If you fall: curl on the side, protect head and chest.\n4. Get up only when there's clear space.\n\nNEVER: Don't bend down for a phone or bag and don't push against the crowd.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d07-morning",
   "day": 7,
   "slot": "MORNING",
-  "title": "Nosebleed: tilt forward, never back",
-  "do": "Lean forward and pinch the soft part for 10–15 minutes.",
-  "dont": "Don't tilt the head back or stuff tissue deep inside.",
+  "cat": "bleeding",
+  "title": "Nosebleed: forward, pinch, 10 minutes",
+  "steps": [
+   "Sit up and lean forward, mouth open.",
+   "Pinch the soft part of the nose, below the bone.",
+   "Hold 10–15 minutes without releasing.",
+   "Spit out blood; if it runs 20+ min, seek help."
+  ],
+  "never": "Don't tilt the head back — blood runs into the stomach.",
   "img": "img/d07-morning.jpg",
-  "caption": "Nosebleed: tilt forward, never back\nLean forward and pinch the soft part for 10–15 minutes.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Nosebleed: forward, pinch, 10 minutes\n\n1. Sit up and lean forward, mouth open.\n2. Pinch the soft part of the nose, below the bone.\n3. Hold 10–15 minutes without releasing.\n4. Spit out blood; if it runs 20+ min, seek help.\n\nNEVER: Don't tilt the head back — blood runs into the stomach.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d07-day",
   "day": 7,
   "slot": "DAY",
-  "title": "Broken CFL or old thermometer: mercury without a vacuum",
-  "do": "Ventilate, collect beads with tape or card, seal in a jar.",
-  "dont": "Don't vacuum or sweep with a broom.",
+  "cat": "poison",
+  "title": "Broken CFL or thermometer: mercury",
+  "steps": [
+   "Ventilate the room, keep children and pets out.",
+   "Wear gloves; collect beads with tape or a card.",
+   "Seal everything in a glass jar with water, label it.",
+   "Hand it to hazardous waste; if a lot spilled, call the service."
+  ],
+  "never": "Don't vacuum or sweep with a broom — mercury becomes vapour.",
   "img": "img/d07-day.jpg",
-  "caption": "Broken CFL or old thermometer: mercury without a vacuum\nVentilate, collect beads with tape or card, seal in a jar.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Broken CFL or thermometer: mercury\n\n1. Ventilate the room, keep children and pets out.\n2. Wear gloves; collect beads with tape or a card.\n3. Seal everything in a glass jar with water, label it.\n4. Hand it to hazardous waste; if a lot spilled, call the service.\n\nNEVER: Don't vacuum or sweep with a broom — mercury becomes vapour.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d07-evening",
   "day": 7,
   "slot": "EVENING",
-  "title": "Brake failure downhill: downshift, don't panic-stop",
-  "do": "Downshift, apply the handbrake gradually, aim for an escape lane.",
-  "dont": "Don't switch the engine off at speed.",
+  "cat": "road",
+  "title": "Brake failure downhill",
+  "steps": [
+   "Pump the pedal hard and fast — pressure may return.",
+   "Downshift to a lower gear for engine braking.",
+   "Apply the handbrake gradually, not in one jerk.",
+   "Aim for an uphill slope, gravel or a soft barrier."
+  ],
+  "never": "Don't switch off the engine — you lose steering assist.",
   "img": "img/d07-evening.jpg",
-  "caption": "Brake failure downhill: downshift, don't panic-stop\nDownshift, apply the handbrake gradually, aim for an escape lane.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Brake failure downhill\n\n1. Pump the pedal hard and fast — pressure may return.\n2. Downshift to a lower gear for engine braking.\n3. Apply the handbrake gradually, not in one jerk.\n4. Aim for an uphill slope, gravel or a soft barrier.\n\nNEVER: Don't switch off the engine — you lose steering assist.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d08-morning",
   "day": 8,
   "slot": "MORNING",
-  "title": "Head injury: the signs that show up hours later",
-  "do": "Watch for vomiting, drowsiness, unequal pupils — go to the ER.",
-  "dont": "Don't let them sleep unmonitored.",
+  "cat": "trauma",
+  "title": "Head injury: the signs that come hours later",
+  "steps": [
+   "Watch 24 h: vomiting, drowsiness, unequal pupils, clear fluid from the nose.",
+   "Wake the person every 2 hours the first night.",
+   "No alcohol, no aspirin, no sports.",
+   "Any red flag — CT scan at the ER."
+  ],
+  "never": "Don't let them 'sleep it off' after losing consciousness.",
   "img": "img/d08-morning.jpg",
-  "caption": "Head injury: the signs that show up hours later\nWatch for vomiting, drowsiness, unequal pupils — go to the ER.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Head injury: the signs that come hours later\n\n1. Watch 24 h: vomiting, drowsiness, unequal pupils, clear fluid from the nose.\n2. Wake the person every 2 hours the first night.\n3. No alcohol, no aspirin, no sports.\n4. Any red flag — CT scan at the ER.\n\nNEVER: Don't let them 'sleep it off' after losing consciousness.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d08-day",
   "day": 8,
   "slot": "DAY",
-  "title": "Carbon monoxide: the silent killer in your home",
-  "do": "Get to fresh air, call, open windows and doors.",
-  "dont": "Don't stay inside to find the leak, no flames.",
+  "cat": "poison",
+  "title": "Carbon monoxide: silent killer",
+  "steps": [
+   "Open windows and doors, get everyone outside.",
+   "Call the fire service, not just a technician.",
+   "No flames, no switches, no phone inside.",
+   "Hospital: CO binds haemoglobin; oxygen is the antidote."
+  ],
+  "never": "Don't go back in to find the leak.",
   "img": "img/d08-day.jpg",
-  "caption": "Carbon monoxide: the silent killer in your home\nGet to fresh air, call, open windows and doors.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Carbon monoxide: silent killer\n\n1. Open windows and doors, get everyone outside.\n2. Call the fire service, not just a technician.\n3. No flames, no switches, no phone inside.\n4. Hospital: CO binds haemoglobin; oxygen is the antidote.\n\nNEVER: Don't go back in to find the leak.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d08-evening",
   "day": 8,
   "slot": "EVENING",
-  "title": "Electric shock: cut the power before you touch anyone",
-  "do": "Switch off the supply or use a dry wooden stick.",
-  "dont": "Don't grab the person while they are still live.",
+  "cat": "electric",
+  "title": "Electric shock: cut the power first",
+  "steps": [
+   "Switch off the breaker or unplug the device.",
+   "If you can't, push the person away with dry wood or plastic.",
+   "Check breathing; start CPR if absent.",
+   "All electric shocks need an ECG — the heart rhythm can fail hours later."
+  ],
+  "never": "Don't touch the person while they are still in contact with the current.",
   "img": "img/d08-evening.jpg",
-  "caption": "Electric shock: cut the power before you touch anyone\nSwitch off the supply or use a dry wooden stick.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Electric shock: cut the power first\n\n1. Switch off the breaker or unplug the device.\n2. If you can't, push the person away with dry wood or plastic.\n3. Check breathing; start CPR if absent.\n4. All electric shocks need an ECG — the heart rhythm can fail hours later.\n\nNEVER: Don't touch the person while they are still in contact with the current.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d09-morning",
   "day": 9,
   "slot": "MORNING",
-  "title": "Suspected fracture: immobilize, never straighten",
-  "do": "Splint in the position found, ice around, go to the ER.",
-  "dont": "Don't push bones back or massage the limb.",
+  "cat": "trauma",
+  "title": "Suspected fracture: splint as found",
+  "steps": [
+   "Don't try to straighten the limb.",
+   "Splint in the position found, including the joints above and below.",
+   "Ice around, not on, the injury; elevate if possible.",
+   "Open fracture: cover with a clean dressing, don't push bone back."
+  ],
+  "never": "Don't massage, pull or 'set' the bone.",
   "img": "img/d09-morning.jpg",
-  "caption": "Suspected fracture: immobilize, never straighten\nSplint in the position found, ice around, go to the ER.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Suspected fracture: splint as found\n\n1. Don't try to straighten the limb.\n2. Splint in the position found, including the joints above and below.\n3. Ice around, not on, the injury; elevate if possible.\n4. Open fracture: cover with a clean dressing, don't push bone back.\n\nNEVER: Don't massage, pull or 'set' the bone.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d09-day",
   "day": 9,
   "slot": "DAY",
-  "title": "Tick bite: steady pull, no oil, no burning",
-  "do": "Fine tweezers close to the skin, pull straight out, see a doctor.",
-  "dont": "Don't twist, burn or cover the tick with oil.",
+  "cat": "animal",
+  "title": "Tick bite: steady pull",
+  "steps": [
+   "Use fine tweezers close to the skin.",
+   "Pull straight up, steadily, without twisting.",
+   "Disinfect; save the tick in a jar for testing.",
+   "See a doctor if a red ring or fever appears within 4 weeks."
+  ],
+  "never": "Don't burn, oil or squeeze the tick.",
   "img": "img/d09-day.jpg",
-  "caption": "Tick bite: steady pull, no oil, no burning\nFine tweezers close to the skin, pull straight out, see a doctor.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Tick bite: steady pull\n\n1. Use fine tweezers close to the skin.\n2. Pull straight up, steadily, without twisting.\n3. Disinfect; save the tick in a jar for testing.\n4. See a doctor if a red ring or fever appears within 4 weeks.\n\nNEVER: Don't burn, oil or squeeze the tick.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d09-evening",
   "day": 9,
   "slot": "EVENING",
-  "title": "Hypothermia: no hot bath, no alcohol",
-  "do": "Dry clothes, wrap, warm gradually, warm drinks if fully alert.",
-  "dont": "Don't rub the limbs or give alcohol.",
+  "cat": "cold",
+  "title": "Hypothermia: warm slowly",
+  "steps": [
+   "Move to shelter, remove wet clothes, cut them off if needed.",
+   "Wrap in layers, including the head; warm the trunk first.",
+   "Warm sweet drinks only if fully alert.",
+   "Handle gently — the cold heart can stop with rough movement."
+  ],
+  "never": "Don't rub the limbs, don't use a hot bath, no alcohol.",
   "img": "img/d09-evening.jpg",
-  "caption": "Hypothermia: no hot bath, no alcohol\nDry clothes, wrap, warm gradually, warm drinks if fully alert.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Hypothermia: warm slowly\n\n1. Move to shelter, remove wet clothes, cut them off if needed.\n2. Wrap in layers, including the head; warm the trunk first.\n3. Warm sweet drinks only if fully alert.\n4. Handle gently — the cold heart can stop with rough movement.\n\nNEVER: Don't rub the limbs, don't use a hot bath, no alcohol.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d10-morning",
   "day": 10,
   "slot": "MORNING",
-  "title": "Heat stroke at 40°C: cool the brain first",
-  "do": "Shade, remove clothes, cold water, ice on neck and groin, call EMS.",
-  "dont": "Don't give fever pills — this is not a fever.",
+  "cat": "heart",
+  "title": "Heat stroke at 40°C",
+  "steps": [
+   "Move to shade, remove excess clothing.",
+   "Cool aggressively: cold water, ice packs on neck, armpits, groin.",
+   "Fan the skin while wetting it.",
+   "Call emergency services — this is life-threatening."
+  ],
+  "never": "Don't give fever pills and don't leave them alone.",
   "img": "img/d10-morning.jpg",
-  "caption": "Heat stroke at 40°C: cool the brain first\nShade, remove clothes, cold water, ice on neck and groin, call EMS.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Heat stroke at 40°C\n\n1. Move to shade, remove excess clothing.\n2. Cool aggressively: cold water, ice packs on neck, armpits, groin.\n3. Fan the skin while wetting it.\n4. Call emergency services — this is life-threatening.\n\nNEVER: Don't give fever pills and don't leave them alone.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d10-day",
   "day": 10,
   "slot": "DAY",
-  "title": "Animal bite: wash 15 minutes, then think about rabies",
-  "do": "Soap and running water 15 minutes, hospital the same day.",
-  "dont": "Don't stitch it tight or skip the vaccine course.",
+  "cat": "animal",
+  "title": "Animal bite: wash 15 minutes",
+  "steps": [
+   "Wash with soap and running water for 15 minutes.",
+   "Control bleeding with pressure, cover with a clean dressing.",
+   "Go to hospital the same day — rabies risk is time-critical.",
+   "Note the animal and whether it's vaccinated."
+  ],
+  "never": "Don't stitch tightly and don't skip the vaccine course.",
   "img": "img/d10-day.jpg",
-  "caption": "Animal bite: wash 15 minutes, then think about rabies\nSoap and running water 15 minutes, hospital the same day.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Animal bite: wash 15 minutes\n\n1. Wash with soap and running water for 15 minutes.\n2. Control bleeding with pressure, cover with a clean dressing.\n3. Go to hospital the same day — rabies risk is time-critical.\n4. Note the animal and whether it's vaccinated.\n\nNEVER: Don't stitch tightly and don't skip the vaccine course.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d10-evening",
   "day": 10,
   "slot": "EVENING",
-  "title": "Fire in a high-rise: smoke in the stairwell",
-  "do": "Feel the door, stay if it's cool, wet towels under doors, call.",
-  "dont": "Don't use the lift or open a hot door.",
+  "cat": "smoke",
+  "title": "Fire in a high-rise",
+  "steps": [
+   "Feel the door with the back of your hand.",
+   "Cool? Seal gaps with wet towels, call, signal from the window.",
+   "Hot? Use the stairs, stay low, never the lift.",
+   "If smoke is thick, crawl under it."
+  ],
+  "never": "Don't open a hot door and don't jump.",
   "img": "img/d10-evening.jpg",
-  "caption": "Fire in a high-rise: smoke in the stairwell\nFeel the door, stay if it's cool, wet towels under doors, call.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Fire in a high-rise\n\n1. Feel the door with the back of your hand.\n2. Cool? Seal gaps with wet towels, call, signal from the window.\n3. Hot? Use the stairs, stay low, never the lift.\n4. If smoke is thick, crawl under it.\n\nNEVER: Don't open a hot door and don't jump.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d11-morning",
   "day": 11,
   "slot": "MORNING",
-  "title": "Sting in the throat: the airway is closing",
-  "do": "Call EMS, use adrenaline if available, ice the area.",
-  "dont": "Don't wait for it to pass on its own.",
+  "cat": "airway",
+  "title": "Sting in the throat: airway swelling",
+  "steps": [
+   "Call emergency services immediately.",
+   "Use an adrenaline auto-injector if available.",
+   "Sit upright, ice the neck, sip cold water slowly.",
+   "If the voice changes, this is an emergency — say it."
+  ],
+  "never": "Don't wait for swelling to pass on its own.",
   "img": "img/d11-morning.jpg",
-  "caption": "Sting in the throat: the airway is closing\nCall EMS, use adrenaline if available, ice the area.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Sting in the throat: airway swelling\n\n1. Call emergency services immediately.\n2. Use an adrenaline auto-injector if available.\n3. Sit upright, ice the neck, sip cold water slowly.\n4. If the voice changes, this is an emergency — say it.\n\nNEVER: Don't wait for swelling to pass on its own.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d11-day",
   "day": 11,
   "slot": "DAY",
-  "title": "Botulism: the symptoms you cannot wait out",
-  "do": "Go to the ER immediately and bring the food container.",
-  "dont": "Don't try to treat it at home with charcoal.",
+  "cat": "poison",
+  "title": "Botulism: symptoms you can't wait out",
+  "steps": [
+   "Double vision, dry mouth, drooping eyelids, trouble swallowing.",
+   "Go to the ER now, bring the jar or can.",
+   "Don't eat more of the suspect food.",
+   "Antitoxin works early; later it's intensive care."
+  ],
+  "never": "Don't treat at home with charcoal or 'wait until morning'.",
   "img": "img/d11-day.jpg",
-  "caption": "Botulism: the symptoms you cannot wait out\nGo to the ER immediately and bring the food container.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Botulism: symptoms you can't wait out\n\n1. Double vision, dry mouth, drooping eyelids, trouble swallowing.\n2. Go to the ER now, bring the jar or can.\n3. Don't eat more of the suspect food.\n4. Antitoxin works early; later it's intensive care.\n\nNEVER: Don't treat at home with charcoal or 'wait until morning'.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d11-evening",
   "day": 11,
   "slot": "EVENING",
-  "title": "Aggressive dog pack: do not run",
-  "do": "Stand still, back away slowly, put a barrier between you.",
-  "dont": "Don't scream, run or stare it in the eyes.",
+  "cat": "animal",
+  "title": "Aggressive dog pack",
+  "steps": [
+   "Don't run and don't scream.",
+   "Stand sideways, arms in, avoid eye contact.",
+   "Back away slowly; put a bag, bike or car between you.",
+   "If attacked, protect the throat and face, call for help."
+  ],
+  "never": "Don't corner the animal or try to pet it.",
   "img": "img/d11-evening.jpg",
-  "caption": "Aggressive dog pack: do not run\nStand still, back away slowly, put a barrier between you.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Aggressive dog pack\n\n1. Don't run and don't scream.\n2. Stand sideways, arms in, avoid eye contact.\n3. Back away slowly; put a bag, bike or car between you.\n4. If attacked, protect the throat and face, call for help.\n\nNEVER: Don't corner the animal or try to pet it.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d12-morning",
   "day": 12,
   "slot": "MORNING",
-  "title": "Metal in the eye: don't rub, don't pull",
-  "do": "Rinse gently, cover the eye, ER for anything embedded.",
-  "dont": "Don't try to remove an embedded object.",
+  "cat": "trauma",
+  "title": "Metal in the eye",
+  "steps": [
+   "Don't rub — blinking drives it deeper.",
+   "Rinse with clean water or saline.",
+   "Cover both eyes loosely (the eyes move together).",
+   "Embedded object: ER only, no removal attempts."
+  ],
+  "never": "Don't use tweezers or magnets on the eye.",
   "img": "img/d12-morning.jpg",
-  "caption": "Metal in the eye: don't rub, don't pull\nRinse gently, cover the eye, ER for anything embedded.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Metal in the eye\n\n1. Don't rub — blinking drives it deeper.\n2. Rinse with clean water or saline.\n3. Cover both eyes loosely (the eyes move together).\n4. Embedded object: ER only, no removal attempts.\n\nNEVER: Don't use tweezers or magnets on the eye.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d12-day",
   "day": 12,
   "slot": "DAY",
-  "title": "Oil fire: a glass of water turns it into a fireball",
-  "do": "Lid on the pan, switch off the heat, leave the kitchen.",
-  "dont": "Don't pour water or carry the burning pan outside.",
+  "cat": "burn",
+  "title": "Oil fire: lid, not water",
+  "steps": [
+   "Switch off the heat if it's safe.",
+   "Cover the pan with a lid or a metal tray.",
+   "Leave it to cool for at least 30 minutes.",
+   "If it spread, leave the flat and call the fire service."
+  ],
+  "never": "Don't pour water and don't carry the burning pan outside.",
   "img": "img/d12-day.jpg",
-  "caption": "Oil fire: a glass of water turns it into a fireball\nLid on the pan, switch off the heat, leave the kitchen.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Oil fire: lid, not water\n\n1. Switch off the heat if it's safe.\n2. Cover the pan with a lid or a metal tray.\n3. Leave it to cool for at least 30 minutes.\n4. If it spread, leave the flat and call the fire service.\n\nNEVER: Don't pour water and don't carry the burning pan outside.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d12-evening",
   "day": 12,
   "slot": "EVENING",
+  "cat": "trauma",
   "title": "Lost in the woods at dusk",
-  "do": "Stay put, build shelter, make noise, conserve the phone battery.",
-  "dont": "Don't keep walking in the dark.",
+  "steps": [
+   "Stop walking — you'll walk in circles.",
+   "Find shelter from wind, insulate from the ground.",
+   "Make noise and light at intervals; conserve the phone.",
+   "Mark your position so rescuers can find you."
+  ],
+  "never": "Don't cross water or climb cliffs in the dark.",
   "img": "img/d12-evening.jpg",
-  "caption": "Lost in the woods at dusk\nStay put, build shelter, make noise, conserve the phone battery.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Lost in the woods at dusk\n\n1. Stop walking — you'll walk in circles.\n2. Find shelter from wind, insulate from the ground.\n3. Make noise and light at intervals; conserve the phone.\n4. Mark your position so rescuers can find you.\n\nNEVER: Don't cross water or climb cliffs in the dark.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d13-morning",
   "day": 13,
   "slot": "MORNING",
-  "title": "Hypertensive crisis: lower it slowly, not fast",
-  "do": "Sit down, call for advice, take only your prescribed medication.",
-  "dont": "Don't stack extra pills to drop the numbers fast.",
+  "cat": "heart",
+  "title": "Hypertensive crisis: lower slowly",
+  "steps": [
+   "Sit down, rest 5 minutes, measure again.",
+   "Call for advice; take only your prescribed medication.",
+   "No coffee, no smoking, no stress.",
+   "Chest pain, vision loss, weakness — emergency services."
+  ],
+  "never": "Don't stack extra pills to drop the numbers fast — that causes strokes.",
   "img": "img/d13-morning.jpg",
-  "caption": "Hypertensive crisis: lower it slowly, not fast\nSit down, call for advice, take only your prescribed medication.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Hypertensive crisis: lower slowly\n\n1. Sit down, rest 5 minutes, measure again.\n2. Call for advice; take only your prescribed medication.\n3. No coffee, no smoking, no stress.\n4. Chest pain, vision loss, weakness — emergency services.\n\nNEVER: Don't stack extra pills to drop the numbers fast — that causes strokes.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d13-day",
   "day": 13,
   "slot": "DAY",
+  "cat": "child",
   "title": "Object in a child's nose or ear",
-  "do": "Keep the child calm and go to the ER.",
-  "dont": "Don't poke at it — you push it deeper.",
+  "steps": [
+   "Keep the child calm and upright.",
+   "Don't let them blow hard — it can push it into the airway.",
+   "ER or ENT; a button battery or magnet is urgent.",
+   "Note what and when, tell the doctor."
+  ],
+  "never": "Don't poke with tweezers or cotton buds.",
   "img": "img/d13-day.jpg",
-  "caption": "Object in a child's nose or ear\nKeep the child calm and go to the ER.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Object in a child's nose or ear\n\n1. Keep the child calm and upright.\n2. Don't let them blow hard — it can push it into the airway.\n3. ER or ENT; a button battery or magnet is urgent.\n4. Note what and when, tell the doctor.\n\nNEVER: Don't poke with tweezers or cotton buds.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d13-evening",
   "day": 13,
   "slot": "EVENING",
+  "cat": "road",
   "title": "Car stalled on a level crossing",
-  "do": "Everyone out, move away from the tracks, call the emergency line.",
-  "dont": "Don't try to restart the engine.",
+  "steps": [
+   "Everyone out and away from the tracks immediately.",
+   "Run at 45° toward the approaching train, not away from it.",
+   "Call the railway emergency number on the crossing sign.",
+   "If a train comes, get at least 5 m away and lie down if needed."
+  ],
+  "never": "Don't try to restart the engine and don't push the car.",
   "img": "img/d13-evening.jpg",
-  "caption": "Car stalled on a level crossing\nEveryone out, move away from the tracks, call the emergency line.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Car stalled on a level crossing\n\n1. Everyone out and away from the tracks immediately.\n2. Run at 45° toward the approaching train, not away from it.\n3. Call the railway emergency number on the crossing sign.\n4. If a train comes, get at least 5 m away and lie down if needed.\n\nNEVER: Don't try to restart the engine and don't push the car.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d14-morning",
   "day": 14,
   "slot": "MORNING",
-  "title": "Amputated finger: how to keep it viable",
-  "do": "Wrap clean, seal in a bag, place the bag in ice water.",
-  "dont": "Don't put the part directly on ice.",
+  "cat": "bleeding",
+  "title": "Amputated finger: keep it cool, not frozen",
+  "steps": [
+   "Stop the bleeding on the stump with pressure and a dressing.",
+   "Wrap the part in clean gauze, seal in a plastic bag.",
+   "Place the bag in ice water — never directly on ice.",
+   "Hospital now; the part can survive 6–8 hours."
+  ],
+  "never": "Don't put the part straight on ice or in water.",
   "img": "img/d14-morning.jpg",
-  "caption": "Amputated finger: how to keep it viable\nWrap clean, seal in a bag, place the bag in ice water.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Amputated finger: keep it cool, not frozen\n\n1. Stop the bleeding on the stump with pressure and a dressing.\n2. Wrap the part in clean gauze, seal in a plastic bag.\n3. Place the bag in ice water — never directly on ice.\n4. Hospital now; the part can survive 6–8 hours.\n\nNEVER: Don't put the part straight on ice or in water.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d14-day",
   "day": 14,
   "slot": "DAY",
-  "title": "Dog ate poison on the street: minutes matter",
-  "do": "Vet now, bring the package or a photo of it.",
-  "dont": "Don't wait for symptoms to appear.",
+  "cat": "animal",
+  "title": "Dog ate poison: minutes count",
+  "steps": [
+   "Call the vet immediately; note the product and amount.",
+   "Bring the package or a photo.",
+   "Don't wait for vomiting or tremors.",
+   "For isoniazid poisoning the antidote is vitamin B6 — vet only."
+  ],
+  "never": "Don't induce vomiting unless the vet tells you to.",
   "img": "img/d14-day.jpg",
-  "caption": "Dog ate poison on the street: minutes matter\nVet now, bring the package or a photo of it.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Dog ate poison: minutes count\n\n1. Call the vet immediately; note the product and amount.\n2. Bring the package or a photo.\n3. Don't wait for vomiting or tremors.\n4. For isoniazid poisoning the antidote is vitamin B6 — vet only.\n\nNEVER: Don't induce vomiting unless the vet tells you to.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d14-evening",
   "day": 14,
   "slot": "EVENING",
-  "title": "Flooded road: 30 cm of moving water moves a car",
-  "do": "Turn around and find another route.",
-  "dont": "Don't test the depth with your car.",
+  "cat": "water",
+  "title": "Flooded road: 30 cm moves a car",
+  "steps": [
+   "Turn around — flowing water is stronger than it looks.",
+   "Never drive into water you can't see the bottom of.",
+   "If stalled in rising water, get out and to higher ground.",
+   "Call for help; don't walk into the current either."
+  ],
+  "never": "Don't test the depth with your car or on foot.",
   "img": "img/d14-evening.jpg",
-  "caption": "Flooded road: 30 cm of moving water moves a car\nTurn around and find another route.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Flooded road: 30 cm moves a car\n\n1. Turn around — flowing water is stronger than it looks.\n2. Never drive into water you can't see the bottom of.\n3. If stalled in rising water, get out and to higher ground.\n4. Call for help; don't walk into the current either.\n\nNEVER: Don't test the depth with your car or on foot.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d15-morning",
   "day": 15,
   "slot": "MORNING",
-  "title": "Panic attack: two minutes of physiology",
-  "do": "Long exhales, name 5 things you see, feet on the floor.",
-  "dont": "Don't fight the feeling or breathe into a bag.",
+  "cat": "panic",
+  "title": "Panic attack: 2 minutes of physiology",
+  "steps": [
+   "Slow the exhale: in 4 s, out 6 s, repeat 10 times.",
+   "Name 5 things you see, 4 you feel, 3 you hear.",
+   "Feet flat on the floor, press them down.",
+   "It peaks in 10 minutes; it is not a heart attack."
+  ],
+  "never": "Don't breathe into a bag or fight the feeling.",
   "img": "img/d15-morning.jpg",
-  "caption": "Panic attack: two minutes of physiology\nLong exhales, name 5 things you see, feet on the floor.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Panic attack: 2 minutes of physiology\n\n1. Slow the exhale: in 4 s, out 6 s, repeat 10 times.\n2. Name 5 things you see, 4 you feel, 3 you hear.\n3. Feet flat on the floor, press them down.\n4. It peaks in 10 minutes; it is not a heart attack.\n\nNEVER: Don't breathe into a bag or fight the feeling.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d15-day",
   "day": 15,
   "slot": "DAY",
-  "title": "Hogweed burn: the pain arrives hours later",
-  "do": "Wash with soap and water, cover from sunlight, see a doctor.",
-  "dont": "Don't expose the skin to sun or pop the blisters.",
+  "cat": "burn",
+  "title": "Hogweed burn: the pain comes later",
+  "steps": [
+   "Wash the skin with soap and plenty of water immediately.",
+   "Keep the area out of sunlight for at least 48 hours.",
+   "Cover with a dry dressing; don't pop blisters.",
+   "See a doctor if the burn is large or on the face."
+  ],
+  "never": "Don't sunbathe or use oil-based creams on the area.",
   "img": "img/d15-day.jpg",
-  "caption": "Hogweed burn: the pain arrives hours later\nWash with soap and water, cover from sunlight, see a doctor.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Hogweed burn: the pain comes later\n\n1. Wash the skin with soap and plenty of water immediately.\n2. Keep the area out of sunlight for at least 48 hours.\n3. Cover with a dry dressing; don't pop blisters.\n4. See a doctor if the burn is large or on the face.\n\nNEVER: Don't sunbathe or use oil-based creams on the area.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d15-evening",
   "day": 15,
   "slot": "EVENING",
+  "cat": "trauma",
   "title": "Blast wave: the two-wall rule",
-  "do": "Two walls from the street, away from glass, mouth slightly open.",
-  "dont": "Don't stand at the window to look.",
+  "steps": [
+   "Get at least two walls between you and the street.",
+   "Stay away from windows and glass.",
+   "Open the mouth slightly to equalize pressure.",
+   "After the blast: check ears, breathing, bleeding."
+  ],
+  "never": "Don't stand at the window to film.",
   "img": "img/d15-evening.jpg",
-  "caption": "Blast wave: the two-wall rule\nTwo walls from the street, away from glass, mouth slightly open.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Blast wave: the two-wall rule\n\n1. Get at least two walls between you and the street.\n2. Stay away from windows and glass.\n3. Open the mouth slightly to equalize pressure.\n4. After the blast: check ears, breathing, bleeding.\n\nNEVER: Don't stand at the window to film.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d16-morning",
   "day": 16,
   "slot": "MORNING",
+  "cat": "airway",
   "title": "Unconscious but breathing: recovery position",
-  "do": "Turn on the side, tilt the head back, call EMS.",
-  "dont": "Don't leave them flat on the back.",
+  "steps": [
+   "Call emergency services.",
+   "Turn on the side, lower arm forward, upper knee bent.",
+   "Tilt the head back slightly, clear the mouth.",
+   "Watch breathing until the ambulance arrives."
+  ],
+  "never": "Don't leave them flat on the back — the tongue blocks the airway.",
   "img": "img/d16-morning.jpg",
-  "caption": "Unconscious but breathing: recovery position\nTurn on the side, tilt the head back, call EMS.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Unconscious but breathing: recovery position\n\n1. Call emergency services.\n2. Turn on the side, lower arm forward, upper knee bent.\n3. Tilt the head back slightly, clear the mouth.\n4. Watch breathing until the ambulance arrives.\n\nNEVER: Don't leave them flat on the back — the tongue blocks the airway.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d16-day",
   "day": 16,
   "slot": "DAY",
-  "title": "Blender cut: check tendons and nerves",
-  "do": "Stop the bleeding, test finger movement, go to the ER.",
-  "dont": "Don't ignore a finger that won't straighten.",
+  "cat": "bleeding",
+  "title": "Blender cut: check tendons",
+  "steps": [
+   "Stop the bleeding with firm pressure 10 minutes.",
+   "Test finger movement and sensation.",
+   "Can't straighten a finger or feel the tip? ER, surgical repair.",
+   "Cover with a clean dressing, keep the hand raised."
+  ],
+  "never": "Don't ignore numbness or a finger that won't move.",
   "img": "img/d16-day.jpg",
-  "caption": "Blender cut: check tendons and nerves\nStop the bleeding, test finger movement, go to the ER.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Blender cut: check tendons\n\n1. Stop the bleeding with firm pressure 10 minutes.\n2. Test finger movement and sensation.\n3. Can't straighten a finger or feel the tip? ER, surgical repair.\n4. Cover with a clean dressing, keep the hand raised.\n\nNEVER: Don't ignore numbness or a finger that won't move.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d16-evening",
   "day": 16,
   "slot": "EVENING",
+  "cat": "road",
   "title": "Tyre blowout at 110 km/h",
-  "do": "Grip the wheel, ease off the gas, let the car slow down.",
-  "dont": "Don't brake hard or yank the wheel.",
+  "steps": [
+   "Grip the wheel with both hands, keep it straight.",
+   "Ease off the gas; let the car slow itself.",
+   "Small corrections only; don't brake hard.",
+   "Below 50 km/h, pull over and brake gently."
+  ],
+  "never": "Don't stamp the brake or yank the wheel.",
   "img": "img/d16-evening.jpg",
-  "caption": "Tyre blowout at 110 km/h\nGrip the wheel, ease off the gas, let the car slow down.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Tyre blowout at 110 km/h\n\n1. Grip the wheel with both hands, keep it straight.\n2. Ease off the gas; let the car slow itself.\n3. Small corrections only; don't brake hard.\n4. Below 50 km/h, pull over and brake gently.\n\nNEVER: Don't stamp the brake or yank the wheel.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d17-morning",
   "day": 17,
   "slot": "MORNING",
+  "cat": "poison",
   "title": "Paracetamol overdose: the liver fails silently",
-  "do": "Go to the ER immediately, even if you feel completely fine.",
-  "dont": "Don't wait for symptoms — by then it's late.",
+  "steps": [
+   "Go to the ER immediately — even if you feel fine.",
+   "Tell them the dose and the time taken.",
+   "Antidote (NAC) works best within 8 hours.",
+   "Bring the pack; don't wait for symptoms."
+  ],
+  "never": "Don't 'wait and see' — symptoms appear when damage is done.",
   "img": "img/d17-morning.jpg",
-  "caption": "Paracetamol overdose: the liver fails silently\nGo to the ER immediately, even if you feel completely fine.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Paracetamol overdose: the liver fails silently\n\n1. Go to the ER immediately — even if you feel fine.\n2. Tell them the dose and the time taken.\n3. Antidote (NAC) works best within 8 hours.\n4. Bring the pack; don't wait for symptoms.\n\nNEVER: Don't 'wait and see' — symptoms appear when damage is done.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d17-day",
   "day": 17,
   "slot": "DAY",
+  "cat": "animal",
   "title": "Spider bite with muscle cramps",
-  "do": "Wash, ice, get to hospital — cramps are the warning sign.",
-  "dont": "Don't cut or suck out the venom.",
+  "steps": [
+   "Wash the bite and apply a cold pack.",
+   "Muscle cramps, sweating, high blood pressure — hospital.",
+   "Keep the person calm and still.",
+   "Antivenom exists; time matters."
+  ],
+  "never": "Don't cut, suck or apply a tight band.",
   "img": "img/d17-day.jpg",
-  "caption": "Spider bite with muscle cramps\nWash, ice, get to hospital — cramps are the warning sign.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Spider bite with muscle cramps\n\n1. Wash the bite and apply a cold pack.\n2. Muscle cramps, sweating, high blood pressure — hospital.\n3. Keep the person calm and still.\n4. Antivenom exists; time matters.\n\nNEVER: Don't cut, suck or apply a tight band.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d17-evening",
   "day": 17,
   "slot": "EVENING",
+  "cat": "animal",
   "title": "Wild boar or moose on the road",
-  "do": "Stop, back away, keep the car between you and the animal.",
-  "dont": "Don't run or corner it.",
+  "steps": [
+   "Stop the car, stay inside, keep the engine running.",
+   "Don't honk or flash lights at close range.",
+   "Back away slowly; give the animal an escape route.",
+   "On foot: get behind a tree or a car, don't run."
+  ],
+  "never": "Don't corner it or try to scare it off.",
   "img": "img/d17-evening.jpg",
-  "caption": "Wild boar or moose on the road\nStop, back away, keep the car between you and the animal.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Wild boar or moose on the road\n\n1. Stop the car, stay inside, keep the engine running.\n2. Don't honk or flash lights at close range.\n3. Back away slowly; give the animal an escape route.\n4. On foot: get behind a tree or a car, don't run.\n\nNEVER: Don't corner it or try to scare it off.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d18-morning",
   "day": 18,
   "slot": "MORNING",
-  "title": "Acute belly pain: no heat, no painkillers",
-  "do": "Call EMS if the belly is rigid or painful to touch.",
-  "dont": "Don't use a hot water bottle or mask it with pills.",
+  "cat": "trauma",
+  "title": "Acute belly pain: no heat, no pills",
+  "steps": [
+   "No food, no water, no painkillers.",
+   "Rigid belly, pain on release, fever — call emergency services.",
+   "Lie with knees bent; that eases the wall tension.",
+   "Note when the pain started and where it moved."
+  ],
+  "never": "Don't use a hot water bottle — it can hide a perforation.",
   "img": "img/d18-morning.jpg",
-  "caption": "Acute belly pain: no heat, no painkillers\nCall EMS if the belly is rigid or painful to touch.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Acute belly pain: no heat, no pills\n\n1. No food, no water, no painkillers.\n2. Rigid belly, pain on release, fever — call emergency services.\n3. Lie with knees bent; that eases the wall tension.\n4. Note when the pain started and where it moved.\n\nNEVER: Don't use a hot water bottle — it can hide a perforation.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d18-day",
   "day": 18,
   "slot": "DAY",
+  "cat": "poison",
   "title": "Superglue on skin or eyelids",
-  "do": "Warm soapy water, a little oil, wait — don't pull.",
-  "dont": "Don't tear the skin apart.",
+  "steps": [
+   "Warm soapy water, soak, don't pull.",
+   "A little vegetable oil helps loosen the bond.",
+   "Eyelids glued: don't force them; cover with a warm wet cloth, ER.",
+   "Never use solvents near the eyes."
+  ],
+  "never": "Don't tear the skin apart or use acetone on the face.",
   "img": "img/d18-day.jpg",
-  "caption": "Superglue on skin or eyelids\nWarm soapy water, a little oil, wait — don't pull.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Superglue on skin or eyelids\n\n1. Warm soapy water, soak, don't pull.\n2. A little vegetable oil helps loosen the bond.\n3. Eyelids glued: don't force them; cover with a warm wet cloth, ER.\n4. Never use solvents near the eyes.\n\nNEVER: Don't tear the skin apart or use acetone on the face.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d18-evening",
   "day": 18,
   "slot": "EVENING",
-  "title": "Rip current: swimming to shore is the fatal mistake",
-  "do": "Swim parallel to the beach, then angle back in.",
-  "dont": "Don't fight straight against the current.",
+  "cat": "water",
+  "title": "Rip current: swim parallel",
+  "steps": [
+   "Don't swim against it — you'll tire out.",
+   "Swim parallel to the beach until you exit the current.",
+   "Then angle back to shore.",
+   "If you can't, float and signal, don't fight."
+  ],
+  "never": "Don't panic-swim straight to the beach.",
   "img": "img/d18-evening.jpg",
-  "caption": "Rip current: swimming to shore is the fatal mistake\nSwim parallel to the beach, then angle back in.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Rip current: swim parallel\n\n1. Don't swim against it — you'll tire out.\n2. Swim parallel to the beach until you exit the current.\n3. Then angle back to shore.\n4. If you can't, float and signal, don't fight.\n\nNEVER: Don't panic-swim straight to the beach.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d19-morning",
   "day": 19,
   "slot": "MORNING",
-  "title": "Hypoglycemia: sugar now, recheck in 15 minutes",
-  "do": "15–20 g of fast sugar, then test again.",
-  "dont": "Don't give anything by mouth if they are unconscious.",
+  "cat": "heart",
+  "title": "Hypoglycemia: sugar now, recheck in 15",
+  "steps": [
+   "Awake and able to swallow: 15–20 g fast sugar (juice, glucose tablets).",
+   "Recheck after 15 minutes; repeat if still low.",
+   "Then a slow carb snack.",
+   "Unconscious: recovery position, call, nothing by mouth."
+  ],
+  "never": "Don't give food or drink to someone who can't swallow.",
   "img": "img/d19-morning.jpg",
-  "caption": "Hypoglycemia: sugar now, recheck in 15 minutes\n15–20 g of fast sugar, then test again.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Hypoglycemia: sugar now, recheck in 15\n\n1. Awake and able to swallow: 15–20 g fast sugar (juice, glucose tablets).\n2. Recheck after 15 minutes; repeat if still low.\n3. Then a slow carb snack.\n4. Unconscious: recovery position, call, nothing by mouth.\n\nNEVER: Don't give food or drink to someone who can't swallow.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d19-day",
   "day": 19,
   "slot": "DAY",
-  "title": "Burst hot-water pipe in the flat",
-  "do": "Shut the valve, protect your feet, ventilate the steam.",
-  "dont": "Don't walk through the steam barefoot.",
+  "cat": "burn",
+  "title": "Burst hot-water pipe",
+  "steps": [
+   "Shut the valve or the main supply.",
+   "Protect your feet; the water can be 70°C+.",
+   "Ventilate the steam before entering the room.",
+   "Burns: cool 20 minutes under running water."
+  ],
+  "never": "Don't walk through the steam barefoot.",
   "img": "img/d19-day.jpg",
-  "caption": "Burst hot-water pipe in the flat\nShut the valve, protect your feet, ventilate the steam.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Burst hot-water pipe\n\n1. Shut the valve or the main supply.\n2. Protect your feet; the water can be 70°C+.\n3. Ventilate the steam before entering the room.\n4. Burns: cool 20 minutes under running water.\n\nNEVER: Don't walk through the steam barefoot.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d19-evening",
   "day": 19,
   "slot": "EVENING",
+  "cat": "cold",
   "title": "Snowbound car overnight",
-  "do": "Engine 10 minutes per hour, clear the exhaust, crack a window.",
-  "dont": "Don't run the engine with a blocked exhaust pipe.",
+  "steps": [
+   "Stay in the car — it's the best shelter.",
+   "Run the engine 10 minutes per hour, not continuously.",
+   "Clear the exhaust pipe of snow every time.",
+   "Crack a window, keep a light on, move your limbs."
+  ],
+  "never": "Don't run the engine with a blocked exhaust — CO kills.",
   "img": "img/d19-evening.jpg",
-  "caption": "Snowbound car overnight\nEngine 10 minutes per hour, clear the exhaust, crack a window.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Snowbound car overnight\n\n1. Stay in the car — it's the best shelter.\n2. Run the engine 10 minutes per hour, not continuously.\n3. Clear the exhaust pipe of snow every time.\n4. Crack a window, keep a light on, move your limbs.\n\nNEVER: Don't run the engine with a blocked exhaust — CO kills.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d20-morning",
   "day": 20,
   "slot": "MORNING",
+  "cat": "trauma",
   "title": "Spinal injury: don't move them",
-  "do": "Keep them still, support the head, call EMS.",
-  "dont": "Don't pull anyone out of a wrecked car.",
+  "steps": [
+   "Keep the head in line with the body, hold it with both hands.",
+   "Don't move them unless there's fire or traffic danger.",
+   "If you must move: log-roll with 3–4 people.",
+   "Call and wait; keep them warm."
+  ],
+  "never": "Don't pull anyone out of a wrecked car.",
   "img": "img/d20-morning.jpg",
-  "caption": "Spinal injury: don't move them\nKeep them still, support the head, call EMS.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Spinal injury: don't move them\n\n1. Keep the head in line with the body, hold it with both hands.\n2. Don't move them unless there's fire or traffic danger.\n3. If you must move: log-roll with 3–4 people.\n4. Call and wait; keep them warm.\n\nNEVER: Don't pull anyone out of a wrecked car.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d20-day",
   "day": 20,
   "slot": "DAY",
-  "title": "Paint and solvent fumes during renovation",
-  "do": "Fresh air, open everything, call if there's dizziness.",
-  "dont": "Don't stay to finish the wall, no flames.",
+  "cat": "poison",
+  "title": "Paint and solvent fumes",
+  "steps": [
+   "Open windows and doors, get to fresh air.",
+   "No flames, no smoking, no switches.",
+   "Rest sitting up; call poison control.",
+   "Headache, nausea, confusion — hospital."
+  ],
+  "never": "Don't stay to finish the wall.",
   "img": "img/d20-day.jpg",
-  "caption": "Paint and solvent fumes during renovation\nFresh air, open everything, call if there's dizziness.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Paint and solvent fumes\n\n1. Open windows and doors, get to fresh air.\n2. No flames, no smoking, no switches.\n3. Rest sitting up; call poison control.\n4. Headache, nausea, confusion — hospital.\n\nNEVER: Don't stay to finish the wall.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d20-evening",
   "day": 20,
   "slot": "EVENING",
+  "cat": "poison",
   "title": "Pepper spray in the eyes",
-  "do": "Rinse 15 minutes with water, blink, breathe through the mouth.",
-  "dont": "Don't rub or use milk and oil.",
+  "steps": [
+   "Rinse with clean water or saline for 15 minutes.",
+   "Blink repeatedly, breathe through the mouth.",
+   "Remove contacts if easy.",
+   "Fresh air; don't rub."
+  ],
+  "never": "Don't use milk or oil — they trap the irritant.",
   "img": "img/d20-evening.jpg",
-  "caption": "Pepper spray in the eyes\nRinse 15 minutes with water, blink, breathe through the mouth.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Pepper spray in the eyes\n\n1. Rinse with clean water or saline for 15 minutes.\n2. Blink repeatedly, breathe through the mouth.\n3. Remove contacts if easy.\n4. Fresh air; don't rub.\n\nNEVER: Don't use milk or oil — they trap the irritant.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d21-morning",
   "day": 21,
   "slot": "MORNING",
+  "cat": "trauma",
   "title": "Internal bleeding after a blow to the belly",
-  "do": "Lie down, keep warm, call EMS, watch for shock.",
-  "dont": "Don't eat, drink or take painkillers.",
+  "steps": [
+   "Lie down, knees bent, keep warm.",
+   "Watch for pale skin, cold sweat, fast pulse, thirst.",
+   "No food, no drink, no painkillers.",
+   "Call emergency services — shock develops fast."
+  ],
+  "never": "Don't let them walk it off or 'see how it feels tomorrow'.",
   "img": "img/d21-morning.jpg",
-  "caption": "Internal bleeding after a blow to the belly\nLie down, keep warm, call EMS, watch for shock.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Internal bleeding after a blow to the belly\n\n1. Lie down, knees bent, keep warm.\n2. Watch for pale skin, cold sweat, fast pulse, thirst.\n3. No food, no drink, no painkillers.\n4. Call emergency services — shock develops fast.\n\nNEVER: Don't let them walk it off or 'see how it feels tomorrow'.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d21-day",
   "day": 21,
   "slot": "DAY",
-  "title": "Child fell from the sofa: five red flags",
-  "do": "Watch 2 hours: vomiting, drowsiness, unequal pupils, clear fluid, seizures.",
-  "dont": "Don't let them sleep it off.",
+  "cat": "child",
+  "title": "Child fell from the sofa: 5 red flags",
+  "steps": [
+   "Watch 2 hours: vomiting, drowsiness, unequal pupils.",
+   "Clear fluid from nose or ear, or a seizure — ER now.",
+   "Keep them awake and calm.",
+   "Apply a cold pack to the bump."
+  ],
+  "never": "Don't let them sleep it off or give aspirin.",
   "img": "img/d21-day.jpg",
-  "caption": "Child fell from the sofa: five red flags\nWatch 2 hours: vomiting, drowsiness, unequal pupils, clear fluid, seizures.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Child fell from the sofa: 5 red flags\n\n1. Watch 2 hours: vomiting, drowsiness, unequal pupils.\n2. Clear fluid from nose or ear, or a seizure — ER now.\n3. Keep them awake and calm.\n4. Apply a cold pack to the bump.\n\nNEVER: Don't let them sleep it off or give aspirin.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d21-evening",
   "day": 21,
   "slot": "EVENING",
-  "title": "Downed power line: shuffle, don't stride",
-  "do": "Shuffle with feet together and get 10 metres away.",
-  "dont": "Don't run or touch anything metal.",
+  "cat": "electric",
+  "title": "Downed power line",
+  "steps": [
+   "Stay at least 10 m away.",
+   "Shuffle with feet together — don't take steps.",
+   "Don't touch anything metal or wet.",
+   "Call the grid emergency number."
+  ],
+  "never": "Don't run and don't drive over the cable.",
   "img": "img/d21-evening.jpg",
-  "caption": "Downed power line: shuffle, don't stride\nShuffle with feet together and get 10 metres away.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Downed power line\n\n1. Stay at least 10 m away.\n2. Shuffle with feet together — don't take steps.\n3. Don't touch anything metal or wet.\n4. Call the grid emergency number.\n\nNEVER: Don't run and don't drive over the cable.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d22-morning",
   "day": 22,
   "slot": "MORNING",
+  "cat": "heart",
   "title": "Cardiac arrest: compress, don't hesitate",
-  "do": "Call, push hard 100–120 per minute, use the AED when it arrives.",
-  "dont": "Don't stop compressions to look for a pulse for long.",
+  "steps": [
+   "Call, then start compressions: centre of the chest, 5–6 cm deep.",
+   "100–120 per minute, let the chest rise fully.",
+   "AED: turn on, follow the voice prompts.",
+   "Continue until the ambulance takes over."
+  ],
+  "never": "Don't stop to search for a pulse for long.",
   "img": "img/d22-morning.jpg",
-  "caption": "Cardiac arrest: compress, don't hesitate\nCall, push hard 100–120 per minute, use the AED when it arrives.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Cardiac arrest: compress, don't hesitate\n\n1. Call, then start compressions: centre of the chest, 5–6 cm deep.\n2. 100–120 per minute, let the chest rise fully.\n3. AED: turn on, follow the voice prompts.\n4. Continue until the ambulance takes over.\n\nNEVER: Don't stop to search for a pulse for long.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d22-day",
   "day": 22,
   "slot": "DAY",
-  "title": "Mushroom poisoning: late symptoms are the worst",
-  "do": "ER immediately, bring the leftovers or the peelings.",
-  "dont": "Don't wait for the 12-hour mark to feel bad.",
+  "cat": "poison",
+  "title": "Mushroom poisoning: late symptoms are worst",
+  "steps": [
+   "ER immediately, bring the leftovers or peelings.",
+   "Note the time eaten and when symptoms started.",
+   "No alcohol, no food.",
+   "Late onset (12 h+) suggests the deadliest species."
+  ],
+  "never": "Don't wait for symptoms to become severe.",
   "img": "img/d22-day.jpg",
-  "caption": "Mushroom poisoning: late symptoms are the worst\nER immediately, bring the leftovers or the peelings.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Mushroom poisoning: late symptoms are worst\n\n1. ER immediately, bring the leftovers or peelings.\n2. Note the time eaten and when symptoms started.\n3. No alcohol, no food.\n4. Late onset (12 h+) suggests the deadliest species.\n\nNEVER: Don't wait for symptoms to become severe.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d22-evening",
   "day": 22,
   "slot": "EVENING",
+  "cat": "poison",
   "title": "Chemical plant release",
-  "do": "Move upwind and uphill, cover your nose with a wet cloth.",
-  "dont": "Don't run downwind or into the cloud.",
+  "steps": [
+   "Move upwind and uphill, away from low ground.",
+   "Cover nose and mouth with a wet cloth.",
+   "Get inside, close windows, seal gaps, switch off ventilation.",
+   "Listen to official instructions; don't drive into the cloud."
+  ],
+  "never": "Don't run downwind or shelter in a basement.",
   "img": "img/d22-evening.jpg",
-  "caption": "Chemical plant release\nMove upwind and uphill, cover your nose with a wet cloth.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Chemical plant release\n\n1. Move upwind and uphill, away from low ground.\n2. Cover nose and mouth with a wet cloth.\n3. Get inside, close windows, seal gaps, switch off ventilation.\n4. Listen to official instructions; don't drive into the cloud.\n\nNEVER: Don't run downwind or shelter in a basement.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d23-morning",
   "day": 23,
   "slot": "MORNING",
-  "title": "Frostbite: no snow, no rubbing",
-  "do": "Warm water at 37–39°C, no rubbing, get medical help.",
-  "dont": "Don't use snow, hot water or direct heat.",
+  "cat": "cold",
+  "title": "Frostbite: warm water, no rubbing",
+  "steps": [
+   "Get out of the cold; remove wet clothes and jewellery.",
+   "Warm in water at 37–39°C for 20–30 minutes.",
+   "Don't walk on frostbitten feet.",
+   "Cover with dry gauze; separate fingers and toes."
+  ],
+  "never": "Don't rub with snow, use hot water or a heater.",
   "img": "img/d23-morning.jpg",
-  "caption": "Frostbite: no snow, no rubbing\nWarm water at 37–39°C, no rubbing, get medical help.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Frostbite: warm water, no rubbing\n\n1. Get out of the cold; remove wet clothes and jewellery.\n2. Warm in water at 37–39°C for 20–30 minutes.\n3. Don't walk on frostbitten feet.\n4. Cover with dry gauze; separate fingers and toes.\n\nNEVER: Don't rub with snow, use hot water or a heater.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d23-day",
   "day": 23,
   "slot": "DAY",
-  "title": "E-scooter battery fire in the flat",
-  "do": "Water, evacuate everyone, call the fire service.",
-  "dont": "Don't use a dry powder extinguisher on lithium.",
+  "cat": "smoke",
+  "title": "E-scooter battery fire",
+  "steps": [
+   "Evacuate everyone, close the door behind you.",
+   "Call the fire service and say 'lithium battery fire'.",
+   "If small and safe: water, lots of it.",
+   "Don't breathe the smoke — it's toxic."
+  ],
+  "never": "Don't use a dry powder extinguisher on lithium cells.",
   "img": "img/d23-day.jpg",
-  "caption": "E-scooter battery fire in the flat\nWater, evacuate everyone, call the fire service.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "E-scooter battery fire\n\n1. Evacuate everyone, close the door behind you.\n2. Call the fire service and say 'lithium battery fire'.\n3. If small and safe: water, lots of it.\n4. Don't breathe the smoke — it's toxic.\n\nNEVER: Don't use a dry powder extinguisher on lithium cells.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d23-evening",
   "day": 23,
   "slot": "EVENING",
-  "title": "Motorcyclist down: don't remove the helmet",
-  "do": "Keep them still, support the neck, call EMS.",
-  "dont": "Don't take the helmet off unless they're not breathing.",
+  "cat": "trauma",
+  "title": "Motorcyclist down: helmet stays on",
+  "steps": [
+   "Call emergency services, stop traffic.",
+   "Don't remove the helmet unless they're not breathing.",
+   "Keep the head in line with the spine.",
+   "Keep them warm, talk calmly."
+  ],
+  "never": "Don't sit them up or take the helmet off.",
   "img": "img/d23-evening.jpg",
-  "caption": "Motorcyclist down: don't remove the helmet\nKeep them still, support the neck, call EMS.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Motorcyclist down: helmet stays on\n\n1. Call emergency services, stop traffic.\n2. Don't remove the helmet unless they're not breathing.\n3. Keep the head in line with the spine.\n4. Keep them warm, talk calmly.\n\nNEVER: Don't sit them up or take the helmet off.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d24-morning",
   "day": 24,
   "slot": "MORNING",
+  "cat": "poison",
   "title": "Acid or lye swallowed",
-  "do": "Rinse the mouth, small sips of water, ER now.",
-  "dont": "Don't induce vomiting or try to neutralize it.",
+  "steps": [
+   "Rinse the mouth with water, spit it out.",
+   "Small sips of water — 100–200 ml, no more.",
+   "ER now; bring the container.",
+   "Sit upright if breathing is hard."
+  ],
+  "never": "Don't induce vomiting and don't neutralize with soda or vinegar.",
   "img": "img/d24-morning.jpg",
-  "caption": "Acid or lye swallowed\nRinse the mouth, small sips of water, ER now.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Acid or lye swallowed\n\n1. Rinse the mouth with water, spit it out.\n2. Small sips of water — 100–200 ml, no more.\n3. ER now; bring the container.\n4. Sit upright if breathing is hard.\n\nNEVER: Don't induce vomiting and don't neutralize with soda or vinegar.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d24-day",
   "day": 24,
   "slot": "DAY",
-  "title": "Pet choking on a bone or toy",
-  "do": "Modified Heimlich for animals, then the vet.",
-  "dont": "Don't put your fingers down the throat.",
+  "cat": "animal",
+  "title": "Pet choking",
+  "steps": [
+   "Open the mouth, look — remove only what you can see.",
+   "Small animals: hold back legs up, 5 back blows.",
+   "Modified Heimlich: press behind the rib cage.",
+   "Vet immediately, even if it clears."
+  ],
+  "never": "Don't put fingers down the throat — you'll push it deeper.",
   "img": "img/d24-day.jpg",
-  "caption": "Pet choking on a bone or toy\nModified Heimlich for animals, then the vet.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Pet choking\n\n1. Open the mouth, look — remove only what you can see.\n2. Small animals: hold back legs up, 5 back blows.\n3. Modified Heimlich: press behind the rib cage.\n4. Vet immediately, even if it clears.\n\nNEVER: Don't put fingers down the throat — you'll push it deeper.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d24-evening",
   "day": 24,
   "slot": "EVENING",
+  "cat": "trauma",
   "title": "Trapped in rubble",
-  "do": "Cover your mouth, tap in threes, save your voice.",
-  "dont": "Don't shout constantly — dust and fatigue.",
+  "steps": [
+   "Cover nose and mouth with cloth to filter dust.",
+   "Tap on pipes or stone in threes — rescuers listen for rhythm.",
+   "Save your voice; shout only when you hear them close.",
+   "Conserve energy and warmth."
+  ],
+  "never": "Don't shout constantly and don't light a flame.",
   "img": "img/d24-evening.jpg",
-  "caption": "Trapped in rubble\nCover your mouth, tap in threes, save your voice.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Trapped in rubble\n\n1. Cover nose and mouth with cloth to filter dust.\n2. Tap on pipes or stone in threes — rescuers listen for rhythm.\n3. Save your voice; shout only when you hear them close.\n4. Conserve energy and warmth.\n\nNEVER: Don't shout constantly and don't light a flame.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d25-morning",
   "day": 25,
   "slot": "MORNING",
+  "cat": "trauma",
   "title": "Kidney colic or something worse",
-  "do": "ER for blood in urine, fever or no urine at all.",
-  "dont": "Don't take a hot bath and wait it out.",
+  "steps": [
+   "Blood in urine, fever, no urine at all — ER.",
+   "Pain from the back to the groin in waves suggests colic.",
+   "Drink small amounts if not vomiting.",
+   "Warm compress on the lower back may ease it."
+  ],
+  "never": "Don't take a hot bath and wait when there's fever.",
   "img": "img/d25-morning.jpg",
-  "caption": "Kidney colic or something worse\nER for blood in urine, fever or no urine at all.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Kidney colic or something worse\n\n1. Blood in urine, fever, no urine at all — ER.\n2. Pain from the back to the groin in waves suggests colic.\n3. Drink small amounts if not vomiting.\n4. Warm compress on the lower back may ease it.\n\nNEVER: Don't take a hot bath and wait when there's fever.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d25-day",
   "day": 25,
   "slot": "DAY",
-  "title": "Lightning through plumbing and wiring",
-  "do": "Stay away from water, landlines and plugged devices.",
-  "dont": "Don't shower or do dishes during a storm.",
+  "cat": "electric",
+  "title": "Lightning through plumbing",
+  "steps": [
+   "Stay away from taps, showers and landlines.",
+   "Unplug sensitive devices before the storm.",
+   "Stay inside 30 minutes after the last thunder.",
+   "If someone is struck: it's safe to touch them, start CPR."
+  ],
+  "never": "Don't shower or wash dishes during a storm.",
   "img": "img/d25-day.jpg",
-  "caption": "Lightning through plumbing and wiring\nStay away from water, landlines and plugged devices.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Lightning through plumbing\n\n1. Stay away from taps, showers and landlines.\n2. Unplug sensitive devices before the storm.\n3. Stay inside 30 minutes after the last thunder.\n4. If someone is struck: it's safe to touch them, start CPR.\n\nNEVER: Don't shower or wash dishes during a storm.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d25-evening",
   "day": 25,
   "slot": "EVENING",
+  "cat": "road",
   "title": "Fog pile-up on the motorway",
-  "do": "Get behind the barrier, upwind, call and stay there.",
-  "dont": "Don't stand between the cars.",
+  "steps": [
+   "Switch on hazard lights, get out on the safe side.",
+   "Get behind the barrier, upwind of the cars.",
+   "Call and give the kilometre marker.",
+   "Don't stand between vehicles."
+  ],
+  "never": "Don't stay in the car in a pile-up lane.",
   "img": "img/d25-evening.jpg",
-  "caption": "Fog pile-up on the motorway\nGet behind the barrier, upwind, call and stay there.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Fog pile-up on the motorway\n\n1. Switch on hazard lights, get out on the safe side.\n2. Get behind the barrier, upwind of the cars.\n3. Call and give the kilometre marker.\n4. Don't stand between vehicles.\n\nNEVER: Don't stay in the car in a pile-up lane.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d26-morning",
   "day": 26,
   "slot": "MORNING",
+  "cat": "trauma",
   "title": "Ruptured eardrum",
-  "do": "Keep it dry, no drops, see an ENT doctor.",
-  "dont": "Don't put anything into the ear canal.",
+  "steps": [
+   "Keep the ear dry — no swimming, no drops.",
+   "Don't insert cotton buds.",
+   "See an ENT; most heal in 4–6 weeks.",
+   "Pain, fever or discharge — same day."
+  ],
+  "never": "Don't put anything into the ear canal.",
   "img": "img/d26-morning.jpg",
-  "caption": "Ruptured eardrum\nKeep it dry, no drops, see an ENT doctor.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Ruptured eardrum\n\n1. Keep the ear dry — no swimming, no drops.\n2. Don't insert cotton buds.\n3. See an ENT; most heal in 4–6 weeks.\n4. Pain, fever or discharge — same day.\n\nNEVER: Don't put anything into the ear canal.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d26-day",
   "day": 26,
   "slot": "DAY",
+  "cat": "poison",
   "title": "Nitrate poisoning in a child",
-  "do": "ER, bring the food they ate.",
-  "dont": "Don't give more of the same food or water.",
+  "steps": [
+   "Bluish lips, drowsiness, vomiting — ER.",
+   "Bring the food they ate.",
+   "No more of the same food or water.",
+   "This needs oxygen and medical care, not home treatment."
+  ],
+  "never": "Don't try to 'flush it out' with more water.",
   "img": "img/d26-day.jpg",
-  "caption": "Nitrate poisoning in a child\nER, bring the food they ate.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Nitrate poisoning in a child\n\n1. Bluish lips, drowsiness, vomiting — ER.\n2. Bring the food they ate.\n3. No more of the same food or water.\n4. This needs oxygen and medical care, not home treatment.\n\nNEVER: Don't try to 'flush it out' with more water.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d26-evening",
   "day": 26,
   "slot": "EVENING",
+  "cat": "cold",
   "title": "No water in the heat",
-  "do": "Shade, ration, don't eat, don't talk.",
-  "dont": "Don't drink urine or seawater.",
+  "steps": [
+   "Stay in shade, move at night.",
+   "Don't eat — digestion costs water.",
+   "Ration sweat: slow breathing, minimal talking.",
+   "Signal for help; collect dew with cloth."
+  ],
+  "never": "Don't drink urine or seawater.",
   "img": "img/d26-evening.jpg",
-  "caption": "No water in the heat\nShade, ration, don't eat, don't talk.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "No water in the heat\n\n1. Stay in shade, move at night.\n2. Don't eat — digestion costs water.\n3. Ration sweat: slow breathing, minimal talking.\n4. Signal for help; collect dew with cloth.\n\nNEVER: Don't drink urine or seawater.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d27-morning",
   "day": 27,
   "slot": "MORNING",
+  "cat": "heart",
   "title": "Asthma attack without an inhaler",
-  "do": "Sit upright, pursed-lip breathing, call EMS.",
-  "dont": "Don't lie them flat.",
+  "steps": [
+   "Sit upright, lean forward on your hands.",
+   "Pursed-lip breathing: in 2 s, out 4 s.",
+   "Stay calm; call emergency services.",
+   "If lips turn blue or speech is broken — say it on the call."
+  ],
+  "never": "Don't lie flat and don't leave them alone.",
   "img": "img/d27-morning.jpg",
-  "caption": "Asthma attack without an inhaler\nSit upright, pursed-lip breathing, call EMS.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Asthma attack without an inhaler\n\n1. Sit upright, lean forward on your hands.\n2. Pursed-lip breathing: in 2 s, out 4 s.\n3. Stay calm; call emergency services.\n4. If lips turn blue or speech is broken — say it on the call.\n\nNEVER: Don't lie flat and don't leave them alone.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d27-day",
   "day": 27,
   "slot": "DAY",
+  "cat": "electric",
   "title": "Sparking fuse box",
-  "do": "Cut the main switch with dry hands, call an electrician.",
-  "dont": "Don't touch it with wet hands or water.",
+  "steps": [
+   "Don't touch it — call the fire service if it's burning.",
+   "If safe: switch off the main breaker with dry hands.",
+   "Use a dry wooden stick, never metal.",
+   "Keep water away."
+  ],
+  "never": "Don't spray water or touch it with wet hands.",
   "img": "img/d27-day.jpg",
-  "caption": "Sparking fuse box\nCut the main switch with dry hands, call an electrician.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Sparking fuse box\n\n1. Don't touch it — call the fire service if it's burning.\n2. If safe: switch off the main breaker with dry hands.\n3. Use a dry wooden stick, never metal.\n4. Keep water away.\n\nNEVER: Don't spray water or touch it with wet hands.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d27-evening",
   "day": 27,
   "slot": "EVENING",
+  "cat": "water",
   "title": "Sinking into a bog",
-  "do": "Lie flat, spread your weight, roll towards solid ground.",
-  "dont": "Don't struggle upright — you sink faster.",
+  "steps": [
+   "Lie flat on your stomach, arms and legs spread.",
+   "Move slowly, roll toward solid ground.",
+   "Don't lift your head high — keep weight spread.",
+   "Call for help and stay still."
+  ],
+  "never": "Don't struggle upright — you sink faster.",
   "img": "img/d27-evening.jpg",
-  "caption": "Sinking into a bog\nLie flat, spread your weight, roll towards solid ground.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Sinking into a bog\n\n1. Lie flat on your stomach, arms and legs spread.\n2. Move slowly, roll toward solid ground.\n3. Don't lift your head high — keep weight spread.\n4. Call for help and stay still.\n\nNEVER: Don't struggle upright — you sink faster.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d28-morning",
   "day": 28,
   "slot": "MORNING",
+  "cat": "trauma",
   "title": "Blunt trauma to the eye",
-  "do": "Cold pack, no pressure, ER for vision changes.",
-  "dont": "Don't press on the eye or rinse under pressure.",
+  "steps": [
+   "Cold pack for 10 minutes, no pressure on the eyeball.",
+   "Vision changes, blood in the eye, severe pain — ER.",
+   "Don't drive yourself.",
+   "Cover loosely, keep the head raised."
+  ],
+  "never": "Don't press on the eye or rinse under pressure.",
   "img": "img/d28-morning.jpg",
-  "caption": "Blunt trauma to the eye\nCold pack, no pressure, ER for vision changes.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Blunt trauma to the eye\n\n1. Cold pack for 10 minutes, no pressure on the eyeball.\n2. Vision changes, blood in the eye, severe pain — ER.\n3. Don't drive yourself.\n4. Cover loosely, keep the head raised.\n\nNEVER: Don't press on the eye or rinse under pressure.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d28-day",
   "day": 28,
   "slot": "DAY",
+  "cat": "poison",
   "title": "Household chemical on a baby's skin",
-  "do": "Rinse 15 minutes, remove contaminated clothes, call.",
-  "dont": "Don't neutralize with another chemical.",
+  "steps": [
+   "Remove contaminated clothes, rinse 15 minutes with lukewarm water.",
+   "Don't scrub; let the water run.",
+   "Call poison control with the product name.",
+   "Cover with a clean dry dressing."
+  ],
+  "never": "Don't neutralize with another chemical.",
   "img": "img/d28-day.jpg",
-  "caption": "Household chemical on a baby's skin\nRinse 15 minutes, remove contaminated clothes, call.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Household chemical on a baby's skin\n\n1. Remove contaminated clothes, rinse 15 minutes with lukewarm water.\n2. Don't scrub; let the water run.\n3. Call poison control with the product name.\n4. Cover with a clean dry dressing.\n\nNEVER: Don't neutralize with another chemical.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d28-evening",
   "day": 28,
   "slot": "EVENING",
-  "title": "Plane ditching: vest outside, not inside",
-  "do": "Brace, exit, inflate the vest only outside the cabin.",
-  "dont": "Don't inflate the vest inside — you can't get out.",
+  "cat": "water",
+  "title": "Plane ditching",
+  "steps": [
+   "Brace: head down, feet flat, hands behind the head.",
+   "Leave everything; exit via the nearest usable exit.",
+   "Inflate the life vest only outside the cabin.",
+   "Get away from the aircraft, stay together."
+  ],
+  "never": "Don't inflate the vest inside — you'll be trapped.",
   "img": "img/d28-evening.jpg",
-  "caption": "Plane ditching: vest outside, not inside\nBrace, exit, inflate the vest only outside the cabin.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Plane ditching\n\n1. Brace: head down, feet flat, hands behind the head.\n2. Leave everything; exit via the nearest usable exit.\n3. Inflate the life vest only outside the cabin.\n4. Get away from the aircraft, stay together.\n\nNEVER: Don't inflate the vest inside — you'll be trapped.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d29-morning",
   "day": 29,
   "slot": "MORNING",
-  "title": "MARCH: the order that saves trauma patients",
-  "do": "Massive bleeding, airway, breathing, circulation, hypothermia.",
-  "dont": "Don't start with the spine and lose the bleeding.",
+  "cat": "trauma",
+  "title": "MARCH: order for severe trauma",
+  "steps": [
+   "M — massive bleeding: tourniquet or pressure.",
+   "A — airway: open, clear, position.",
+   "R — breathing: check chest, seal open wounds.",
+   "C — circulation, H — hypothermia: keep warm."
+  ],
+  "never": "Don't start with the spine and lose the bleeding.",
   "img": "img/d29-morning.jpg",
-  "caption": "MARCH: the order that saves trauma patients\nMassive bleeding, airway, breathing, circulation, hypothermia.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "MARCH: order for severe trauma\n\n1. M — massive bleeding: tourniquet or pressure.\n2. A — airway: open, clear, position.\n3. R — breathing: check chest, seal open wounds.\n4. C — circulation, H — hypothermia: keep warm.\n\nNEVER: Don't start with the spine and lose the bleeding.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d29-day",
   "day": 29,
   "slot": "DAY",
-  "title": "Home first-aid kit: 10 items that actually matter",
-  "do": "Tourniquet, gauze, burn gel, foil blanket, CO alarm.",
-  "dont": "Don't fill it with expired pills.",
+  "cat": "kit",
+  "title": "Home first-aid kit that works",
+  "steps": [
+   "Tourniquet, haemostatic gauze, pressure bandage.",
+   "Burn gel, foil blanket, gloves, scissors.",
+   "CO alarm and smoke alarm, tested monthly.",
+   "Written emergency numbers and medical ID."
+  ],
+  "never": "Don't fill it with expired pills and cotton wool.",
   "img": "img/d29-day.jpg",
-  "caption": "Home first-aid kit: 10 items that actually matter\nTourniquet, gauze, burn gel, foil blanket, CO alarm.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Home first-aid kit that works\n\n1. Tourniquet, haemostatic gauze, pressure bandage.\n2. Burn gel, foil blanket, gloves, scissors.\n3. CO alarm and smoke alarm, tested monthly.\n4. Written emergency numbers and medical ID.\n\nNEVER: Don't fill it with expired pills and cotton wool.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d29-evening",
   "day": 29,
   "slot": "EVENING",
+  "cat": "kit",
   "title": "Car kit that works",
-  "do": "Tourniquet, foil blanket, window breaker, extinguisher.",
-  "dont": "Don't rely on the factory kit in the boot.",
+  "steps": [
+   "Tourniquet, foil blanket, window breaker, extinguisher.",
+   "Hi-vis vest, torch, warning triangle.",
+   "Water and a power bank.",
+   "Check the expiry dates twice a year."
+  ],
+  "never": "Don't rely on the factory kit in the boot.",
   "img": "img/d29-evening.jpg",
-  "caption": "Car kit that works\nTourniquet, foil blanket, window breaker, extinguisher.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Car kit that works\n\n1. Tourniquet, foil blanket, window breaker, extinguisher.\n2. Hi-vis vest, torch, warning triangle.\n3. Water and a power bank.\n4. Check the expiry dates twice a year.\n\nNEVER: Don't rely on the factory kit in the boot.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d30-morning",
   "day": 30,
   "slot": "MORNING",
+  "cat": "heart",
   "title": "The four-sentence emergency call",
-  "do": "Location, what happened, how many, what you are doing now.",
-  "dont": "Don't hang up until they tell you to.",
+  "steps": [
+   "Where exactly — address, floor, landmark.",
+   "What happened — 'unconscious, not breathing'.",
+   "How many people are hurt.",
+   "What you are doing now; don't hang up first."
+  ],
+  "never": "Don't hang up until the dispatcher ends the call.",
   "img": "img/d30-morning.jpg",
-  "caption": "The four-sentence emergency call\nLocation, what happened, how many, what you are doing now.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "The four-sentence emergency call\n\n1. Where exactly — address, floor, landmark.\n2. What happened — 'unconscious, not breathing'.\n3. How many people are hurt.\n4. What you are doing now; don't hang up first.\n\nNEVER: Don't hang up until the dispatcher ends the call.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d30-day",
   "day": 30,
   "slot": "DAY",
-  "title": "Ten-minute home safety audit",
-  "do": "Meds, cords, water temperature, windows, smoke alarm.",
-  "dont": "Don't assume the child locks still work.",
+  "cat": "child",
+  "title": "10-minute home safety audit",
+  "steps": [
+   "Meds and cleaning products: locked, up high.",
+   "Cords, blind cords, window locks.",
+   "Water temperature below 50°C.",
+   "Smoke and CO alarms, escape route."
+  ],
+  "never": "Don't assume child locks still work — test them.",
   "img": "img/d30-day.jpg",
-  "caption": "Ten-minute home safety audit\nMeds, cords, water temperature, windows, smoke alarm.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "10-minute home safety audit\n\n1. Meds and cleaning products: locked, up high.\n2. Cords, blind cords, window locks.\n3. Water temperature below 50°C.\n4. Smoke and CO alarms, escape route.\n\nNEVER: Don't assume child locks still work — test them.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  },
  {
   "slug": "d30-evening",
   "day": 30,
   "slot": "EVENING",
+  "cat": "kit",
   "title": "Emergency SOS on your phone",
-  "do": "Medical ID, emergency contacts, live location sharing.",
-  "dont": "Don't rely on remembering your PIN in a crisis.",
+  "steps": [
+   "Set Medical ID: conditions, meds, allergies.",
+   "Add two emergency contacts.",
+   "Enable location sharing in the emergency menu.",
+   "Practice: 5 presses of the power button."
+  ],
+  "never": "Don't rely on remembering your PIN in a crisis.",
   "img": "img/d30-evening.jpg",
-  "caption": "Emergency SOS on your phone\nMedical ID, emergency contacts, live location sharing.\nSave this — it buys minutes.\n\n#firstaid #safety #emergency #savealife #health"
+  "caption": "Emergency SOS on your phone\n\n1. Set Medical ID: conditions, meds, allergies.\n2. Add two emergency contacts.\n3. Enable location sharing in the emergency menu.\n4. Practice: 5 presses of the power button.\n\nNEVER: Don't rely on remembering your PIN in a crisis.\n\nSave this — it buys minutes.\n#firstaid #safety #emergency #savealife #health"
  }
 ]
